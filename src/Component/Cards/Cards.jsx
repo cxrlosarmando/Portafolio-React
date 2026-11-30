@@ -1,55 +1,50 @@
 import React from 'react'
+import { projects } from '../../data/projects'
 
 export const Cards = () => {
     return (
-        <>
-            <section id='Proyectos' className="text-gray-400 bg-gray-900 body-font">
-                <div className="container px-5 py-24 mx-auto">
-                    <div className="flex flex-col">
-                        
-                    
-                    </div>
-                    <div className="flex flex-wrap sm:-m-4 -mx-4 -mb-10 -mt-4">
-                        <div className="p-4 md:w-1/3 sm:mb-0 mb-6">
-                            <div className="rounded-lg h-64 overflow-hidden">
-                                <img alt="content" className="object-cover object-center h-full w-full" src="/Aca-estamos-Portada.png"></img>
-                            </div>
-                            <h2 className="text-xl font-medium title-font text-white mt-5">Aca estamos!</h2>
-                            <p className="text-base leading-relaxed mt-2">Proyecto colaborativo para la Municipalidad de Renca, enfocado en crear un banco de talento que facilite a las empresas la búsqueda de candidatos. Este proyecto se desarrolló como parte de mi formación en Generation.</p>
-                            <a className="text-indigo-400 inline-flex items-center mt-3" href="https://github.com/cxrlosarmando/Aca-Estamos-">Ver Más
-                                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" className="w-4 h-4 ml-2" viewBox="0 0 24 24">
-                                    <path d="M5 12h14M12 5l7 7-7 7"></path>
-                                </svg>
-                            </a>
-                        </div>
-                        <div className="p-4 md:w-1/3 sm:mb-0 mb-6">
-                            <div className="rounded-lg h-64 overflow-hidden">
-                                <img alt="content" className="object-cover object-center h-full w-full" src="/TuReceta-Portada.png"></img>
-                            </div>
-                            <h2 className="text-xl font-medium title-font text-white mt-5">TuReceta.cl</h2>
-                            <p className="text-base leading-relaxed mt-2">Este proyecto fusiona dos de mis grandes pasiones: la programación y la cocina. Fue aquí donde di mis primeros pasos en el mundo del código, una experiencia que despertó en mí un profundo amor por la programación. Te invito a explorar recetas y descubrir uno de mis primeros proyectos, creado con dedicación y cariño.</p>
-                            <a className="text-indigo-400 inline-flex items-center mt-3" href='https://cxrlosarmando.github.io/TuReceta.github.io/'>Ver Más
-                                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" className="w-4 h-4 ml-2" viewBox="0 0 24 24">
-                                    <path d="M5 12h14M12 5l7 7-7 7"></path>
-                                </svg>
-                            </a>
-                        </div>
-                        <div className="p-4 md:w-1/3 sm:mb-0 mb-6">
-                            <div className="rounded-lg h-64 overflow-hidden">
-                                <img alt="content" className="object-cover object-center h-full w-full" src="/Zenit.png"></img>
-                            </div>
-                            <h2 className="text-xl font-medium title-font text-white mt-5">Grupo Zenit</h2>
-                            <p className="text-base leading-relaxed mt-2">Uno de mis primeros desafíos profesionales fue rediseñar una página web en Figma y luego implementar los cambios en WordPress utilizando el plugin Avada. Este proyecto me permitió ampliar mis conocimientos y renovar la imagen de la empresa, alineándola mejor con lo que quería transmitir. </p>
-                            <a className="text-indigo-400 inline-flex items-center mt-3" href='https://www.grupozenit.cl/'>Ver Más
-                                <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" className="w-4 h-4 ml-2" viewBox="0 0 24 24">
-                                    <path d="M5 12h14M12 5l7 7-7 7"></path>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </section>
+        <section id="Proyectos" className="text-paper/80 bg-ink body-font border-t border-line">
+            <div className="max-w-6xl px-6 py-24 mx-auto">
+                <p className="font-mono text-xs uppercase tracking-widest2 text-copper mb-3 text-center md:text-left">
+                    Proyectos
+                </p>
+                <h2 className="font-serif italic text-3xl sm:text-4xl text-paper mb-14 text-center md:text-left">
+                    Algunas cosas que he construido
+                </h2>
 
-        </>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    {projects.map((project) => (
+                        <a
+                            key={project.title}
+                            href={project.link}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="group block rounded-xl border border-line overflow-hidden bg-inkSoft hover:border-copper/60 transition-colors"
+                        >
+                            <div className="h-48 overflow-hidden">
+                                <img
+                                    alt={project.title}
+                                    className="object-cover object-top h-full w-full grayscale-[40%] group-hover:grayscale-0 transition-all duration-300"
+                                    src={project.image}
+                                />
+                            </div>
+                            <div className="p-6">
+                                <p className="font-mono text-[11px] uppercase tracking-widest2 text-copper mb-2">
+                                    {project.tag}
+                                </p>
+                                <h3 className="text-lg font-semibold text-paper mb-2">{project.title}</h3>
+                                <p className="text-sm leading-relaxed text-paper/60 mb-4">{project.description}</p>
+                                <span className="inline-flex items-center text-sm font-medium text-paper group-hover:text-copper transition-colors">
+                                    Ver más
+                                    <svg fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24">
+                                        <path d="M5 12h14M12 5l7 7-7 7"></path>
+                                    </svg>
+                                </span>
+                            </div>
+                        </a>
+                    ))}
+                </div>
+            </div>
+        </section>
     )
 }
