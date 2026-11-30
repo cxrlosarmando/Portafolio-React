@@ -2,15 +2,14 @@ import React from 'react'
 
 export const Curriculum = () => {
   return (
-    <>
-     <div className="text-center mt-8">
+    <div className="text-center -mt-4 mb-4">
       <a
-      href="https://drive.google.com/file/d/1h4l812rclJW-r1ZtDi0L3Pn9y3FqHqeW/view?usp=sharing"
-        className="inline-block bg-blue-500 text-white font-bold py-4 px-6 rounded-full hover:bg-blue-600 transition-colors "
+        href="/CV-Carlos-Romero.pdf"
+        download
+        className="inline-flex items-center font-mono text-xs uppercase tracking-widest2 text-paper/60 border-b border-copper/40 pb-1 hover:text-copper hover:border-copper transition-colors"
       >
-        Descargar Mi CV 👀
+        Descargar CV
       </a>
     </div>
-    </>
   )
 }

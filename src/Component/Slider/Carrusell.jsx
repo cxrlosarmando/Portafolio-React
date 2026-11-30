@@ -1,34 +1,46 @@
-import React, { useState, useEffect } from 'react';
+import React from 'react';
 import './Carrusell.css'
+import {
+  SiHtml5,
+  SiCss3,
+  SiJavascript,
+  SiNodedotjs,
+  SiReact,
+  SiTailwindcss,
+  SiWordpress,
+  SiBootstrap,
+  SiMongodb,
+  SiAmazonwebservices,
+} from 'react-icons/si';
+import { TbBrandReactNative } from 'react-icons/tb';
+
 const technologies = [
-  // Aca van las referencias de las imagenes del carrusell
-  { name: 'HTML5', image: '/html5.svg' },
-  { name: 'CSS3', image: '/css3.svg' },
-  { name: 'JS', image: '/javascript.svg' },
-  { name: 'Node.js', image: '/nodedotjs.svg' },
-  { name: 'React', image: '/react.svg' },
-  {name: 'Tailwind', image: '/tailwindcss.svg'},
-  {name: 'WordPress', image: '/wordpress.svg'},
-  {name: 'Boostrap', image: '/bootstrap.svg'},
-  {name: 'mongodb', image: '/mongodb.svg'}
-  
+  { name: 'HTML5', Icon: SiHtml5 },
+  { name: 'CSS3', Icon: SiCss3 },
+  { name: 'JavaScript', Icon: SiJavascript },
+  { name: 'Node.js', Icon: SiNodedotjs },
+  { name: 'React', Icon: SiReact },
+  { name: 'React Native', Icon: TbBrandReactNative },
+  { name: 'Tailwind', Icon: SiTailwindcss },
+  { name: 'AWS', Icon: SiAmazonwebservices },
+  { name: 'WordPress', Icon: SiWordpress },
+  { name: 'Bootstrap', Icon: SiBootstrap },
+  { name: 'MongoDB', Icon: SiMongodb },
 ];
 
 export const Carrusell = () => {
   return (
-    <div className="relative overflow-hidden w-full">
+    <div className="relative overflow-hidden w-full py-10">
       <div className="flex animate-scroll">
         {technologies.concat(technologies).map((tech, index) => (
           <div
             key={index}
-            className="flex-shrink-0 w-24 h-24 flex flex-col items-center p-4"
+            className="flex-shrink-0 w-28 flex flex-col items-center gap-3 px-4"
           >
-            <img
-              src={tech.image}
-              alt={tech.name}
-              className="w-full h-full rounded-full object-cover"
-            />
-            <h3 className="text-lg font-medium text-white mt-2">{tech.name}</h3>
+            <div className="w-16 h-16 flex items-center justify-center rounded-xl border border-line text-paper/60 hover:text-copper hover:border-copper/60 transition-colors">
+              <tech.Icon size={28} />
+            </div>
+            <h3 className="font-mono text-[11px] uppercase tracking-wide text-paper/50 text-center">{tech.name}</h3>
           </div>
         ))}
       </div>
