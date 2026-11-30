@@ -1,5 +1,5 @@
 import React from 'react'
-import { FaLinkedin, FaGithub, FaFigma } from 'react-icons/fa';
+import { FaLinkedin, FaGithub, FaInstagram } from 'react-icons/fa';
 
 export const SocialButtons = () => {
     return (
@@ -32,13 +32,13 @@ export const SocialButtons = () => {
                 </a>
 
                 <a
-                    href="https://www.figma.com/design/Agbtt9dJ9M35lZyGCVZDjW/Portafolio-Carlos-Romero-UX%2FUI-Designer?m=auto&t=931rPLnOxJUIp4Rn-6"
+                    href="https://www.instagram.com/cxrlosarmando/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center rounded-full border border-line text-paper font-semibold py-3 px-6 hover:border-copper hover:text-copper transition-colors"
                 >
-                    <FaFigma className="mr-2" size={20} />
-                    Figma
+                    <FaInstagram className="mr-2" size={20} />
+                    Instagram
                 </a>
             </div>
         </div>

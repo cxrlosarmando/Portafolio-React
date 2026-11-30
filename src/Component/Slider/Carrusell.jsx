@@ -2,7 +2,7 @@ import React from 'react';
 import './Carrusell.css'
 import {
   SiHtml5,
-  SiCss3,
+  SiCss,
   SiJavascript,
   SiNodedotjs,
   SiReact,
@@ -10,19 +10,19 @@ import {
   SiWordpress,
   SiBootstrap,
   SiMongodb,
-  SiAmazonwebservices,
 } from 'react-icons/si';
 import { TbBrandReactNative } from 'react-icons/tb';
+import { FaAws } from 'react-icons/fa';
 
 const technologies = [
   { name: 'HTML5', Icon: SiHtml5 },
-  { name: 'CSS3', Icon: SiCss3 },
+  { name: 'CSS3', Icon: SiCss },
   { name: 'JavaScript', Icon: SiJavascript },
   { name: 'Node.js', Icon: SiNodedotjs },
   { name: 'React', Icon: SiReact },
   { name: 'React Native', Icon: TbBrandReactNative },
   { name: 'Tailwind', Icon: SiTailwindcss },
-  { name: 'AWS', Icon: SiAmazonwebservices },
+  { name: 'AWS', Icon: FaAws },
   { name: 'WordPress', Icon: SiWordpress },
   { name: 'Bootstrap', Icon: SiBootstrap },
   { name: 'MongoDB', Icon: SiMongodb },

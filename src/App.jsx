@@ -2,7 +2,6 @@ import './App.css'
 import { About } from './Component/About/About';
 import { Content } from './Component/Content/Content';
 import { Carrusell } from './Component/Slider/Carrusell';
-import { Curriculum } from './Component/Curriculum/Curriculum';
 import { Cards } from './Component/Cards/Cards';
 import { Volunteering } from './Component/Volunteering/Volunteering';
 import { BugRunner } from './Component/Game/BugRunner';
@@ -14,7 +13,6 @@ function App() {
     <div className="bg-ink min-h-screen">
       <About />
       <Content />
-      <Curriculum />
       <div className="border-t border-line">
         <Carrusell />
       </div>
